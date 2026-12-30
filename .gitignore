@@ -1,0 +1,33 @@
+# built binary and release artifacts
+/pasteport
+/dist/
+
+# Go
+*.test
+*.out
+
+# TLS certs and device registry (generated at runtime)
+*.pem
+*.key
+
+# Flutter / Dart
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/build/
+app/pubspec.lock
+app/packages/*/pubspec.lock
+
+# Electron / Node
+desktop/node_modules/
+desktop/dist/
+desktop/bin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
